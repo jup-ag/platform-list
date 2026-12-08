@@ -323,6 +323,7 @@ import * as runemine from "./runemine";
 import * as saber from "./saber";
 import * as sanctum from "./sanctum";
 import * as sandglass from "./sandglass";
+import * as satRush from "./sat-rush";
 import * as save from "./save";
 import * as securitize from "./securitize";
 import * as sendai from "./sendai";
@@ -752,6 +753,7 @@ export const platforms: PlatformRaw[] = [
   saber.platform,
   sanctum.platform,
   sandglass.platform,
+  satRush.platform,
   save.platform,
   securitize.platform,
   sendai.platform,
@@ -1182,6 +1184,7 @@ export const services: ServiceRaw[] = [
   ...saber.services,
   ...sanctum.services,
   ...sandglass.services,
+  ...satRush.services,
   ...save.services,
   ...securitize.services,
   ...sendai.services,
