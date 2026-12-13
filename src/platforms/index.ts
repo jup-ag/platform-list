@@ -169,6 +169,7 @@ import * as helio from "./helio";
 import * as helium from "./helium";
 import * as helius from "./helius";
 import * as holdium from "./holdium";
+import * as holosol from "./holosol";
 import * as honeyland from "./honeyland";
 import * as hubble from "./hubble";
 import * as hubra from "./hubra";
@@ -599,6 +600,7 @@ export const platforms: PlatformRaw[] = [
   helium.platform,
   helius.platform,
   holdium.platform,
+  holosol.platform,
   honeyland.platform,
   hubble.platform,
   hubra.platform,
@@ -1030,6 +1032,7 @@ export const services: ServiceRaw[] = [
   ...helium.services,
   ...helius.services,
   ...holdium.services,
+  ...holosol.services,
   ...honeyland.services,
   ...hubble.services,
   ...hubra.services,
