@@ -4,7 +4,7 @@ export const platform: PlatformRaw = {
   id: "swaptitan",
   name: "SwapTitan",
   description:
-    "SwapTitan is a no-KYC multi-chain swap aggregator and AI-agent payment rail, routing best-price swaps across Solana DEXs and cross-chain through its own RiftBeam routing engine.",
+    "SwapTitan is a no-KYC multi-chain swap aggregator and AI-agent payment rail, routing best-price swaps across Solana DEXs through its own RiftBeam engine and cross-chain via exchange partners.",
   tags: ["dapp", "dex", "payments", "ai"],
   links: {
     website: "https://swaptitan.net/",
