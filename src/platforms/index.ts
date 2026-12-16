@@ -387,6 +387,7 @@ import * as threshold from "./threshold";
 import * as tibanelabs from "./tibanelabs";
 import * as tiplink from "./tiplink";
 import * as titan from "./titan";
+import * as torosol from "./torosol";
 import * as tramplin from "./tramplin";
 import * as trepa from "./trepa";
 import * as triad from "./triad";
@@ -817,6 +818,7 @@ export const platforms: PlatformRaw[] = [
   tibanelabs.platform,
   tiplink.platform,
   titan.platform,
+  torosol.platform,
   tramplin.platform,
   trepa.platform,
   triad.platform,
@@ -1248,6 +1250,7 @@ export const services: ServiceRaw[] = [
   ...tibanelabs.services,
   ...tiplink.services,
   ...titan.services,
+  ...torosol.services,
   ...tramplin.services,
   ...trepa.services,
   ...triad.services,
