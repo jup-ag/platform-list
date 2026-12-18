@@ -1,24 +1,23 @@
 import { NetworkId, PlatformRaw, ServiceRaw } from "../types";
 export const platform: PlatformRaw = {
   id: "spdr",
-  name: "Spiderswap",
-  description: "Aggregator for Everyone",
+  name: "SPDR",
+  description: "Staking platform for the SPDR token on Solana",
   links: {
-    website: "https://www.spiderswap.io/staking",
+    website: "https://spdr.live",
     discord: "https://discord.com/invite/spiderswap",
     telegram: "https://t.me/Tolysspider",
-    twitter: "https://x.com/carbium",
+    twitter: "https://x.com/SPDRhub",
     github: "https://github.com/itsmodsiw/spidy",
-    documentation: "https://webpaper.spiderswap.io/whitepaper",
+    documentation: "https://spdr.live/whitepaper",
   },
-  platformToken: "AT79ReYU9XtHUTF5vM6Q4oa9K8w7918Fp5SU7G1MDMQY",
-  isDeprecated: true,
+  platformToken: "SPDRqi64yCd5seujmhHs6sdzCkkS5BqgJ4BN3arDDWA",
   tags: ["dapp"],
 };
 
 const contract = {
   name: "Staking",
-  address: "GTavkffQHnDKDH36YNFpk7uxwHNseTRo24tV4HGC8MNY",
+  address: "CarbeVCzypPEbtPJsdCboEkqxYxqT75nmhNUNBtyNPiz",
   networkId: NetworkId.solana,
 };
 
