@@ -10,6 +10,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["dapp", "memecoin", "trading", "defi"],
   isDeprecated: true,
+  deprecatedAt: 1767957675000,
 };
 
 const lendingContract = {

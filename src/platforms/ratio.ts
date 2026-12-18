@@ -8,6 +8,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["dapp"],
   isDeprecated: true,
+  deprecatedAt: 1764950105000,
   platformToken: "ratioMVg27rSZbSvBopUvsdrGUzeALUfFma61mpxc8J",
   tokens: ["USDrbBQwQbQ2oWHUPfA8QBHcyVxKUq1xHyXsSLKdUq2"],
 };

@@ -3,6 +3,7 @@ export const platform: PlatformRaw = {
   id: "sentre",
   name: "Sentre",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   links: {
     website: "https://sentre.io/",
     twitter: "https://x.com/SentreProtocol",

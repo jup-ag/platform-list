@@ -15,6 +15,7 @@ export const platform: PlatformRaw = {
   },
   platformToken: "BANXbTpN8U2cU41FjPxe2Ti37PiT5cCxLUKDQZuJeMMR",
   isDeprecated: true,
+  deprecatedAt: 1780386200000,
 };
 
 export const bondsContract = {

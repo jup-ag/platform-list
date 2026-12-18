@@ -11,6 +11,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["dapp", "defi", "vault"],
   isDeprecated: true,
+  deprecatedAt: 1767953194000,
 };
 
 export const services: ServiceRaw[] = [];

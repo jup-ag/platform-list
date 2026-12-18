@@ -9,6 +9,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["dapp", "vault", "defi"],
   isDeprecated: true,
+  deprecatedAt: 1764950105000,
 };
 
 const mainContract = {

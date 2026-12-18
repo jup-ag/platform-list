@@ -13,6 +13,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["dapp", "lending", "vault"],
   isDeprecated: true,
+  deprecatedAt: 1767953194000,
 };
 
 const lendingV1Contracts: ContractRaw[] = [

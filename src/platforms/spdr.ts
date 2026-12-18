@@ -13,6 +13,7 @@ export const platform: PlatformRaw = {
   },
   platformToken: "AT79ReYU9XtHUTF5vM6Q4oa9K8w7918Fp5SU7G1MDMQY",
   isDeprecated: true,
+  deprecatedAt: 1767711747000,
   tags: ["dapp"],
 };
 

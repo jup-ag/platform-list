@@ -11,6 +11,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["wallet"],
   isDeprecated: true,
+  deprecatedAt: 1772430977000,
 };
 
 export const services: ServiceRaw[] = [];

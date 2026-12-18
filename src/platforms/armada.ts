@@ -7,6 +7,7 @@ export const platform: PlatformRaw = {
   defiLlamaId: "armada-staking",
   tags: ["dapp", "liquidity-provider", "amm"],
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   links: {
     website: "https://armada-alliance.com/",
     twitter: "https://x.com/armadafi",

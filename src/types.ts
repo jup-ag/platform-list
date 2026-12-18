@@ -19,6 +19,12 @@ export type Platform = {
   description?: string;
   defiLlamaId?: string;
   isDeprecated: boolean;
+  /**
+   * When the platform was marked deprecated, in Unix milliseconds. Set exactly
+   * when `isDeprecated` is true. Platforms already deprecated when this
+   * repository started carry its first commit's time (2025-11-28).
+   */
+  deprecatedAt?: number;
   addedAt?: number;
   platformToken?: string;
   tokens?: string[];

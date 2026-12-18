@@ -15,6 +15,7 @@ export const platform: PlatformRaw = {
   tags: ["stablecoin", "defi"],
   tokens: ["GzX1ireZDU865FiMaKrdVB1H6AE8LAqWYCg6chrMrfBw"],
   isDeprecated: true,
+  deprecatedAt: 1767957675000,
 };
 
 export const services: ServiceRaw[] = [];

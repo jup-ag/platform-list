@@ -9,6 +9,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["dapp", "tool"],
   isDeprecated: true,
+  deprecatedAt: 1768233696000,
   platformToken: "sonarX4VtVkQemriJeLm6CKeW3GDMyiBnnAEMw1MRAE",
 };
 export const services: ServiceRaw[] = [];

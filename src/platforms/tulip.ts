@@ -6,6 +6,7 @@ export const platform: PlatformRaw = {
     "Tulip Protocol is a yield aggregator that offered auto-compounding vaults, leveraged yield farming, and lending services.",
   defiLlamaId: "tulip-protocol",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   tags: ["dapp"],
   links: {
     website: "https://tulip.garden/",

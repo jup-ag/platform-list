@@ -15,6 +15,7 @@ export const platform: PlatformRaw = {
     documentation: "https://rflx.fi/faq/",
   },
   isDeprecated: true,
+  deprecatedAt: 1796139233000,
 };
 
 const stakingContract = {

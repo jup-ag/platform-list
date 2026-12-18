@@ -16,6 +16,7 @@ export const platform: PlatformRaw = {
   tags: ["dapp", "dex", "defi", "vault", "trading"],
   platformToken: "J1wnHdKvP34fg7TtYdX63UPJMTdXNzJGEqfNJB22vKjU",
   isDeprecated: true,
+  deprecatedAt: 1797314355000,
 };
 
 // lookupAddressTable Es56bH1dokFwohpWS8XYSfTXavvSEuyob2FnUYzF6pCL

@@ -81,17 +81,18 @@ You can convert images to WebP format using tools like:
 
 ### Platform Metadata
 
-| Field          | Type          | Required | Description                                     |
-| -------------- | ------------- | -------- | ----------------------------------------------- |
-| `id`           | string        | Yes      | Unique identifier (lowercase, no spaces)        |
-| `name`         | string        | Yes      | Display name of the platform                    |
-| `description`  | string        | No       | Brief neutral description of the platform       |
-| `defiLlamaId`  | string        | No       | DefiLlama protocol ID                           |
-| `isDeprecated` | boolean       | No       | Mark platform as deprecated (defaults to false) |
-| `tokens`       | string[]      | No       | Array of token mint addresses                   |
-| `tags`         | PlatformTag[] | Yes      | Platform categories (see below)                 |
-| `links`        | object        | Yes      | Social links and resources                      |
-| `addedAt`      | number        | No       | The timestamp (in ms) of your PR                |
+| Field          | Type          | Required            | Description                                     |
+| -------------- | ------------- | ------------------- | ----------------------------------------------- |
+| `id`           | string        | Yes                 | Unique identifier (lowercase, no spaces)        |
+| `name`         | string        | Yes                 | Display name of the platform                    |
+| `description`  | string        | No                  | Brief neutral description of the platform       |
+| `defiLlamaId`  | string        | No                  | DefiLlama protocol ID                           |
+| `isDeprecated` | boolean       | No                  | Mark platform as deprecated (defaults to false) |
+| `deprecatedAt` | number        | With `isDeprecated` | When the PR setting `isDeprecated` merges (ms)  |
+| `tokens`       | string[]      | No                  | Array of token mint addresses                   |
+| `tags`         | PlatformTag[] | Yes                 | Platform categories (see below)                 |
+| `links`        | object        | Yes                 | Social links and resources                      |
+| `addedAt`      | number        | No                  | The timestamp (in ms) of your PR                |
 
 ### Available Tags
 

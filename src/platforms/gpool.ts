@@ -7,6 +7,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["dapp"],
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
 };
 
 export const services: ServiceRaw[] = [];

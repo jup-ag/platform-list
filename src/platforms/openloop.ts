@@ -8,6 +8,7 @@ export const platform: PlatformRaw = {
     website: "https://openloop.so/",
   },
   isDeprecated: true,
+  deprecatedAt: 1768565369000,
   tags: ["depin"],
 };
 

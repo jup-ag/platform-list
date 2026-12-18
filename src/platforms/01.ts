@@ -5,6 +5,7 @@ export const platform: PlatformRaw = {
   description:
     "01 Exchange is a next-gen trading experience with the speed of centralized exchanges and the integrity of decentralized finance, powered by Nord Engine.",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   tags: ["dapp"],
   links: {
     website: "https://01.xyz/",
