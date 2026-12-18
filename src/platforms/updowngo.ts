@@ -8,7 +8,7 @@ export const platform: PlatformRaw = {
   tags: ["dapp", "trading", "defi"],
   links: {
     website: "https://updowngo.app",
-    twitter: "https://x.com/updowngo_xyz",
+    twitter: "https://x.com/updowngo_app",
   },
 };
 
