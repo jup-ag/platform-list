@@ -7,7 +7,7 @@ export const platform: PlatformRaw = {
     website: "https://spdr.live",
     discord: "https://discord.com/invite/spiderswap",
     telegram: "https://t.me/Tolysspider",
-    twitter: "https://x.com/WebWeaversHub",
+    twitter: "https://x.com/SPDRhub",
     github: "https://github.com/itsmodsiw/spidy",
     documentation: "https://spdr.live/whitepaper",
   },
