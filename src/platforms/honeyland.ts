@@ -11,6 +11,7 @@ export const platform: PlatformRaw = {
     twitter: "https://x.com/PlayHoneyland",
   },
   platformToken: "3dgCCb15HMQSA4Pn3Tfii5vRk7aRqTH95LJjxzsG2Mug",
+  isDeprecated: true,
 };
 
 const contract = {

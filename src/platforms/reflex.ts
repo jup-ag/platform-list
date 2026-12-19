@@ -14,6 +14,7 @@ export const platform: PlatformRaw = {
     github: "https://github.com/reflexfi",
     documentation: "https://rflx.fi/faq/",
   },
+  isDeprecated: true,
 };
 
 const stakingContract = {
