@@ -41,6 +41,11 @@ const meteoraDlmm: ContractRaw = {
   address: "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
   networkId: NetworkId.solana,
 };
+const meteoraDlmmPro: ContractRaw = {
+  name: `DLMM Pro`,
+  address: "dPro1D5wiqnGMH8vMDG23jh35btTHoWdyqXjqkqxe8n",
+  networkId: NetworkId.solana,
+};
 const meteoraDlmmVaults: ContractRaw = {
   name: `DLMM Vaults`,
   address: "vaU6kP7iNEGkbmPkLmZfGwiGxd4Mob24QQCie5R9kd2",
@@ -120,6 +125,15 @@ export const dlmmService: ServiceRaw = {
     "Dynamic Liquidity Market Maker using discrete price bins for zero-slippage swaps and dynamic fees that adjust based on market volatility.",
 };
 
+export const dlmmProService: ServiceRaw = {
+  id: `${platform.id}-dlmm-pro`,
+  name: "DLMM Pro",
+  platformId: platform.id,
+  contractsRaw: [meteoraDlmmPro],
+  description:
+    "Concentrated liquidity pools with NFT positions, on-chain limit orders and optional liquidity mining rewards.",
+};
+
 export const dlmmVaultsService: ServiceRaw = {
   id: `${platform.id}-dlmm-vaults`,
   name: "DLMM Vaults",
@@ -178,6 +192,7 @@ export const services: ServiceRaw[] = [
   poolsService,
   farmsService,
   dlmmService,
+  dlmmProService,
   dlmmVaultsService,
   dammV2Service,
   stakingService,
