@@ -60,6 +60,7 @@ export const programIds = [
   "RateFzvQT8Dz2HqDHAQj22ujp8B5kaBm2FUUkSoLgZm",
   "raTEkEMFeDsvsELyQ5CMk4dS8Yhh3wyXXRL6QESd7p2",
   "rAtEYiVSYnNEDcwqrFGwCbi7gFDYCssu2vmdozzyv4Q",
+  "RatE95FKSzkwCFkZxpAKHS9xRowneMSQGsCLprYTtwU",
 ];
 
 const withdrawableTokensContract = {

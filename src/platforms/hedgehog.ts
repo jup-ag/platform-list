@@ -40,4 +40,48 @@ export const governanceV1Service: ServiceRaw = {
   contractsRaw: [ammContract, swapContract, tokensContract],
 };
 
-export const services: ServiceRaw[] = [governanceV1Service];
+const p2pContract = {
+  name: "P2P",
+  address: "P2PzLraW8YF87BxqZTZ5kgrfvzcrKGPnqUBNhqmcV9B",
+  networkId: NetworkId.solana,
+};
+
+export const p2pService: ServiceRaw = {
+  id: `${platform.id}-p2p`,
+  name: "P2P",
+  platformId: platform.id,
+  contractsRaw: [p2pContract],
+};
+
+const parimutuelContract = {
+  name: "Parimutuel",
+  address: "PARrVs6F5egaNuz8g6pKJyU4ze3eX5xGZCFb3GLiVvu",
+  networkId: NetworkId.solana,
+};
+
+export const parimutuelService: ServiceRaw = {
+  id: `${platform.id}-parimutuel`,
+  name: "Parimutuel",
+  platformId: platform.id,
+  contractsRaw: [parimutuelContract],
+};
+
+const parlayContract = {
+  name: "Parlay",
+  address: "PLYaNRbQs9GWyVQdcLrzPvvZu7NH4W2sneyHcEimLr7",
+  networkId: NetworkId.solana,
+};
+
+export const parlayService: ServiceRaw = {
+  id: `${platform.id}-parlay`,
+  name: "Parlay",
+  platformId: platform.id,
+  contractsRaw: [parlayContract],
+};
+
+export const services: ServiceRaw[] = [
+  governanceV1Service,
+  p2pService,
+  parimutuelService,
+  parlayService,
+];

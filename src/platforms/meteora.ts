@@ -186,6 +186,21 @@ export const liquidityAirdropService: ServiceRaw = {
     "Distribution mechanism for token projects to reward early liquidity providers with airdrops based on their participation in pools.",
 };
 
+const metStaking: ContractRaw = {
+  name: "MET Staking",
+  address: "refnrNncADccJPZEB5hHuiFVb3trY5LH39ykwMD59Ht",
+  networkId: NetworkId.solana,
+};
+
+export const metStakingService: ServiceRaw = {
+  id: `${platform.id}-met-staking`,
+  name: "MET Staking",
+  platformId: platform.id,
+  contractsRaw: [metStaking],
+  description:
+    "MET stakers earn a share of protocol fees and can unstake after a cooldown or immediately with a penalty.",
+};
+
 export const services: ServiceRaw[] = [
   stableSwapService,
   vaultsService,
@@ -199,4 +214,5 @@ export const services: ServiceRaw[] = [
   bondingCurveService,
   zapService,
   liquidityAirdropService,
+  metStakingService,
 ];

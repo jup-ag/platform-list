@@ -36,4 +36,17 @@ export const service: ServiceRaw = {
   contractsRaw: [stakingContract, lockerContract],
 };
 
-export const services: ServiceRaw[] = [service];
+const proxyRewarderContract = {
+  name: "Proxy Rewarder",
+  address: "gateVwTnKyFrE8nxUUgfzoZTPKgJQZUbLsEidpG4Dp2",
+  networkId: NetworkId.solana,
+};
+
+export const proxyRewarderService: ServiceRaw = {
+  id: `${platform.id}-proxy-rewarder`,
+  name: "Proxy Rewarder",
+  platformId: platform.id,
+  contractsRaw: [proxyRewarderContract],
+};
+
+export const services: ServiceRaw[] = [service, proxyRewarderService];

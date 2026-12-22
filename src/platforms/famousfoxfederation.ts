@@ -65,9 +65,23 @@ export const tmiService: ServiceRaw = {
   contractsRaw: [],
 };
 
+const tokenMarketContract = {
+  name: "Token Market",
+  address: "8BYmYs3zsBhftNELJdiKsCN2WyCBbrTwXd6WG4AFPr6n",
+  networkId: NetworkId.solana,
+};
+
+export const tokenMarketService: ServiceRaw = {
+  id: `${platform.id}-token-market`,
+  name: "Token Market",
+  platformId: platform.id,
+  contractsRaw: [tokenMarketContract],
+};
+
 export const services: ServiceRaw[] = [
   stakingService,
   mainService,
   missionsService,
   tmiService,
+  tokenMarketService,
 ];

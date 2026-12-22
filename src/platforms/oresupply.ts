@@ -70,9 +70,37 @@ export const v3Service: ServiceRaw = {
   contractsRaw: [v3Contract],
 };
 
+const stakingContract = {
+  name: "Staking",
+  address: "STkEAu2cEyQp5ktgUauRVq8es6mEP2w6ixw4NEd5tDJ",
+  networkId: NetworkId.solana,
+};
+
+export const stakingService: ServiceRaw = {
+  id: `${platform.id}-staking`,
+  name: "Staking",
+  platformId: platform.id,
+  contractsRaw: [stakingContract],
+};
+
+const stakingV2Contract = {
+  name: "Staking V2",
+  address: "stakecNP3FpiExZPCgZfqRgumVzi6dNqnfrjwXyTgeH",
+  networkId: NetworkId.solana,
+};
+
+export const stakingV2Service: ServiceRaw = {
+  id: `${platform.id}-staking-v2`,
+  name: "Staking V2",
+  platformId: platform.id,
+  contractsRaw: [stakingV2Contract],
+};
+
 export const services: ServiceRaw[] = [
   service,
   v1Service,
   v2Service,
   v3Service,
+  stakingService,
+  stakingV2Service,
 ];
