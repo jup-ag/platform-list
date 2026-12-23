@@ -6,6 +6,7 @@ export const platform: PlatformRaw = {
     "Mining is the process by which new HALO tokens are created and distributed to users",
   tags: ["tool"],
   isDeprecated: true,
+  deprecatedAt: 1771401511000,
   links: {
     website: "https://halo.supply/",
     documentation: "https://halo.supply/about",

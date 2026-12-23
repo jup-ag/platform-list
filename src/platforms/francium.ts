@@ -6,6 +6,7 @@ export const platform: PlatformRaw = {
     "Francium is a DeFi yield strategy platform providing leveraged/hedged farming, DeFi strategies & on-chain trading strategies.",
   defiLlamaId: "francium",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   links: {
     website: "https://francium.io/",
     discord: "https://discord.gg/francium",

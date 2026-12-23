@@ -3,6 +3,7 @@ export const platform: PlatformRaw = {
   id: "uprock",
   name: "UpRock",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   tags: ["depin", "dapp", "ai"],
   links: {
     website: "https://uprock.com/",

@@ -9,6 +9,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["tool", "wallet"],
   isDeprecated: true,
+  deprecatedAt: 1764950105000,
 };
 
 const multisigContract = {

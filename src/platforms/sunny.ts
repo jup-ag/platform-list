@@ -10,6 +10,7 @@ export const platform: PlatformRaw = {
   tags: ["dapp"],
   platformToken: "SUNNYWgPQmFxe9wTZzNK7iPnJ3vYDrkgnxJRJm1s3ag",
   isDeprecated: true,
+  deprecatedAt: 1764950105000,
 };
 
 const poolContract = {

@@ -4,6 +4,7 @@ export const platform: PlatformRaw = {
   name: "Serum",
   defiLlamaId: "serum",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   links: {
     website: "https://projectserum.com/",
     twitter: "https://x.com/projectserum",

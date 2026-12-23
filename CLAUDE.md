@@ -36,6 +36,7 @@ export const platform: PlatformRaw = {
   tags: ["dapp", ...],                     // see PlatformTag in types.ts
   addedAt: <unix ms timestamp>,            // optional
   isDeprecated: true,                      // only if deprecated
+  deprecatedAt: <unix ms timestamp>,       // with isDeprecated: when its PR merges
 };
 
 // If platform has contracts:

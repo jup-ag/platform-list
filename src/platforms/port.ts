@@ -4,6 +4,7 @@ export const platform: PlatformRaw = {
   name: "Port",
   defiLlamaId: "port-finance",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   tags: ["dapp", "lending", "defi"],
   links: {
     website: "https://mainnet.port.finance/lending",

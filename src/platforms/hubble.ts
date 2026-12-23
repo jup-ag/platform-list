@@ -6,6 +6,7 @@ export const platform: PlatformRaw = {
     "Hubble Protocol was a DeFi platform that enabled users to borrow USDH stablecoin against crypto collateral with low interest rates.",
   tags: ["dapp", "stablecoin", "defi", "lending"],
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   links: {
     website: "https://app.hubbleprotocol.io/",
     twitter: "https://x.com/hubbleprotocol",

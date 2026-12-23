@@ -13,6 +13,7 @@ export const platform: PlatformRaw = {
   tags: ["dapp", "lst"],
   tokens: ["7dHbWXmci3dT8UFYWYZweBLXgycu7Y3iL6trKn1Y7ARj"],
   isDeprecated: true,
+  deprecatedAt: 1764950105000,
 };
 
 const mainContract = {

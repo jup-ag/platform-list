@@ -4,6 +4,7 @@ export const platform: PlatformRaw = {
   name: "Quarry",
   defiLlamaId: "quarry",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   links: {
     website: "https://app.quarry.so/",
     github: "https://github.com/QuarryProtocol",

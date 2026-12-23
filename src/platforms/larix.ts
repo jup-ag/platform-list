@@ -12,6 +12,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["dapp", "lending", "defi"],
   isDeprecated: true,
+  deprecatedAt: 1764950105000,
 };
 
 const lendingContract = {

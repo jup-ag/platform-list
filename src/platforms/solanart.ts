@@ -8,6 +8,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["nft-marketplace"],
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
 };
 
 const mainContract = {

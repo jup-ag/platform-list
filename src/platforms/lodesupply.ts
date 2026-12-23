@@ -9,6 +9,7 @@ export const platform: PlatformRaw = {
     website: "https://ore.supply/",
   },
   isDeprecated: true,
+  deprecatedAt: 1767711747000,
 };
 
 const v3Contract: ContractRaw = {
