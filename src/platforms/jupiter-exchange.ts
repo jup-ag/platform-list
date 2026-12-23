@@ -404,6 +404,45 @@ const deltaNeutralVaultService: ServiceRaw = {
     "Delta Neutral Vaults providing hedged investment strategies to minimize market risk.",
 };
 
+const dovesContract: ContractRaw = {
+  name: "Doves Oracle",
+  address: "DoVEsk76QybCEHQGzkvYPWLQu9gzNoZZZt3TPiL597e",
+  networkId: NetworkId.solana,
+};
+
+export const dovesService: ServiceRaw = {
+  id: `${platform.id}-doves`,
+  name: "Doves Oracle",
+  platformId: platform.id,
+  contractsRaw: [dovesContract],
+};
+
+const lendDexContract: ContractRaw = {
+  name: "Lend DEX",
+  address: "jupZ4m2GqUCJ5iueMfzQf8khFfH31d4XAQt3RzCT9Vd",
+  networkId: NetworkId.solana,
+};
+
+export const lendDexService: ServiceRaw = {
+  id: `${platform.id}-lend-dex`,
+  name: "Lend DEX",
+  platformId: platform.id,
+  contractsRaw: [lendDexContract],
+};
+
+const lendLiquidityContract: ContractRaw = {
+  name: "Lend Liquidity",
+  address: "jupeiUmn818Jg1ekPURTpr4mFo29p46vygyykFJ3wZC",
+  networkId: NetworkId.solana,
+};
+
+export const lendLiquidityService: ServiceRaw = {
+  id: `${platform.id}-lend-liquidity`,
+  name: "Lend Liquidity",
+  platformId: platform.id,
+  contractsRaw: [lendLiquidityContract],
+};
+
 export const services: ServiceRaw[] = [
   swapV7Service,
   swapV6Service,
@@ -433,4 +472,7 @@ export const services: ServiceRaw[] = [
   rewardsHubService,
   deltaNeutralVaultService,
   reclaimService,
+  dovesService,
+  lendDexService,
+  lendLiquidityService,
 ];

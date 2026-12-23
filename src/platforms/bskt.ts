@@ -28,4 +28,17 @@ export const bsktStakingService: ServiceRaw = {
   contractsRaw: [bsktStakingContract],
 };
 
-export const services: ServiceRaw[] = [bsktStakingService];
+const bsktVestingContract = {
+  name: "BSKT Vesting",
+  address: "BSKTvA6XG9QyqhW5Hgq8pG8pm5NnvuYyc4pYefSzM62X",
+  networkId: NetworkId.solana,
+};
+
+export const bsktVestingService: ServiceRaw = {
+  id: `${platform.id}-vesting`,
+  name: "BSKT Vesting",
+  platformId: platform.id,
+  contractsRaw: [bsktVestingContract],
+};
+
+export const services: ServiceRaw[] = [bsktStakingService, bsktVestingService];

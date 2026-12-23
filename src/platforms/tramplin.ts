@@ -25,4 +25,18 @@ export const mainService: ServiceRaw = {
   contractsRaw: [mainContract],
 };
 
-export const services: ServiceRaw[] = [mainService];
+const epochContract = {
+  name: "Epoch Distribution",
+  address: "EoB583odi1Nw7RUtd41m8PSm46aDLwPN5sN3fx1TUkRw",
+  networkId: NetworkId.solana,
+};
+
+export const epochService: ServiceRaw = {
+  id: `${platform.id}-epoch`,
+  name: "Epoch Distribution",
+  platformId: platform.id,
+  contractsRaw: [epochContract],
+  description: "Prize draw held once per Solana epoch.",
+};
+
+export const services: ServiceRaw[] = [mainService, epochService];

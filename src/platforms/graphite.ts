@@ -57,4 +57,22 @@ export const nftGen2service: ServiceRaw = {
     "NFT staking for Taiyo Robotics Gen2 collection holders to earn rewards and access utilities.",
 };
 
-export const services: ServiceRaw[] = [service, nftGen1service, nftGen2service];
+const rewardBoostContract = {
+  name: "Taiyo Reward Boost",
+  address: "89Euv9gHgbtT93Bj2LhcYjy8pZ1adEVm2NBFqExkRJRw",
+  networkId: NetworkId.solana,
+};
+
+export const rewardBoostService: ServiceRaw = {
+  id: `${platform.id}-reward-boost`,
+  name: "Taiyo Reward Boost",
+  platformId: platform.id,
+  contractsRaw: [rewardBoostContract],
+};
+
+export const services: ServiceRaw[] = [
+  service,
+  nftGen1service,
+  nftGen2service,
+  rewardBoostService,
+];

@@ -42,4 +42,21 @@ export const dtfService: ServiceRaw = {
     "Direct Token Financing presale system enabling projects to distribute tokens directly to community members.",
 };
 
-export const services: ServiceRaw[] = [lfgService, dtfService];
+const dtfPresaleContract = {
+  name: "DTF Presale",
+  address: "wtfdJKwQG9A4ayuouBEip6Hoi1DcsAAHVxeHmG5HG7E",
+  networkId: NetworkId.solana,
+};
+
+export const dtfPresaleService: ServiceRaw = {
+  id: `${platform.id}-dtf-presale`,
+  name: "DTF Presale",
+  platformId: platform.id,
+  contractsRaw: [dtfPresaleContract],
+};
+
+export const services: ServiceRaw[] = [
+  lfgService,
+  dtfService,
+  dtfPresaleService,
+];
