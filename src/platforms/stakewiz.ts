@@ -4,7 +4,6 @@ export const platform: PlatformRaw = {
   name: "Stakewiz",
   description:
     "Stakewiz is a validator monitoring and analytics platform for Solana, providing real-time performance metrics, stake distribution data, and insights to help users make informed staking decisions.",
-  defiLlamaId: "stakewise",
   links: {
     website: "https://stakewiz.com/",
     twitter: "https://x.com/laine_sa_",
