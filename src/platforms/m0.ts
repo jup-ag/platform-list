@@ -2,12 +2,12 @@ import { PlatformRaw, ServiceRaw, NetworkId } from "../types";
 
 export const platform: PlatformRaw = {
   id: "m0",
-  name: "M^0",
+  name: "M0",
   description:
     "Universal stablecoin middleware enabling builders to create application-specific digital dollars backed by US Treasury bills.",
   links: {
     website: "https://www.m0.org",
-    twitter: "https://x.com/m0foundation",
+    twitter: "https://x.com/m0",
     github: "https://github.com/m0-foundation",
     documentation: "https://docs.m0.org",
   },
