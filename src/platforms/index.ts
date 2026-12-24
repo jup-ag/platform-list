@@ -147,6 +147,7 @@ import * as gamma from "./gamma";
 import * as garden from "./garden";
 import * as gary from "./gary";
 import * as gauntlet from "./gauntlet";
+import * as gearbox from "./gearbox";
 import * as gecko from "./gecko";
 import * as gemini from "./gemini";
 import * as genesysgo from "./genesysgo";
@@ -604,6 +605,7 @@ export const platforms: PlatformRaw[] = [
   garden.platform,
   gary.platform,
   gauntlet.platform,
+  gearbox.platform,
   gecko.platform,
   gemini.platform,
   genesysgo.platform,
@@ -1062,6 +1064,7 @@ export const services: ServiceRaw[] = [
   ...garden.services,
   ...gary.services,
   ...gauntlet.services,
+  ...gearbox.services,
   ...gecko.services,
   ...gemini.services,
   ...genesysgo.services,
