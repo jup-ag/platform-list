@@ -24,6 +24,16 @@ describe("Platforms", () => {
     });
   });
 
+  it("should date exactly the deprecated platforms", () => {
+    const mismatched = platforms
+      .filter(
+        (platform) =>
+          platform.isDeprecated !== (platform.deprecatedAt !== undefined),
+      )
+      .map((platform) => platform.id);
+    expect(mismatched).toEqual([]);
+  });
+
   // test for duplicates
   it("should not have duplicate ids", () => {
     const ids = platforms.map((platform) => platform.id);

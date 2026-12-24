@@ -4,6 +4,7 @@ export const platform: PlatformRaw = {
   name: "Clone",
   defiLlamaId: "clone-protocol",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   tags: ["tool"],
   links: {
     website: "https://clone.so/",

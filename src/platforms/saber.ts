@@ -4,6 +4,7 @@ export const platform: PlatformRaw = {
   name: "Saber",
   defiLlamaId: "saber",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   tags: ["dapp", "dex", "amm"],
   links: {
     website: "https://claim.saberdao.so/",

@@ -12,6 +12,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["tool", "dapp"],
   isDeprecated: true,
+  deprecatedAt: 1767957675000,
 };
 
 export const mainContract = {

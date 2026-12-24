@@ -10,6 +10,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["dapp", "lending", "vault", "defi"],
   isDeprecated: true,
+  deprecatedAt: 1764950105000,
   platformToken: "PRT88RkA4Kg5z7pKnezeNH4mafTvtQdfFgpQTGRjz44",
   tokens: [
     "Ea5SjE2Y6yvCeW5dYTn7PYMuW5ikXkvbGdcmSnXeaLjS",

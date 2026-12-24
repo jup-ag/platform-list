@@ -12,6 +12,7 @@ export const platform: PlatformRaw = {
   description:
     "Atrix was a Serum-based AMM offering permissionless liquidity pools and yield farming.",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
 };
 
 const farmContract = {

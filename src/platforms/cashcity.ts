@@ -11,6 +11,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["gaming"],
   isDeprecated: true,
+  deprecatedAt: 1780386200000,
   tokens: ["9QYybdHqCWB53h3bpJ6DY2ojgXavQKKe2yZR66xzDAKh"],
   addedAt: 1771499370000,
 };

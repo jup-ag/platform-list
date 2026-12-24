@@ -12,6 +12,7 @@ export const platform: PlatformRaw = {
   },
   tags: ["launchpad"],
   isDeprecated: true,
+  deprecatedAt: 1767957675000,
 };
 
 const contract = {

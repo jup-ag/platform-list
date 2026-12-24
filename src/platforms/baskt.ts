@@ -13,6 +13,7 @@ export const platform: PlatformRaw = {
   },
   platformToken: "Ejq4Xr7KwHtLPkfGr3DGkKSgyGCuZvsndeyj92yXpump",
   isDeprecated: true,
+  deprecatedAt: 1767953194000,
 };
 
 export const services: ServiceRaw[] = [];

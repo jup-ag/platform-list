@@ -16,6 +16,7 @@ export const platform: PlatformRaw = {
     "Cropper was a decentralized exchange offering AMM pools and concentrated liquidity (CLMM) for token trading.",
   tags: ["dapp"],
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
 };
 
 const stakingContract = {

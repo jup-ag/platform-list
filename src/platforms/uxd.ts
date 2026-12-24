@@ -6,6 +6,7 @@ export const platform: PlatformRaw = {
     "Decentralized stablecoin stabilized by an asset liability management module",
   defiLlamaId: "uxd",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   tags: ["stablecoin", "defi"],
   links: {
     website: "https://uxd.fi/",

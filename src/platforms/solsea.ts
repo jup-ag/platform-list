@@ -3,6 +3,7 @@ export const platform: PlatformRaw = {
   id: "solsea",
   name: "Solsea",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   links: {
     website: "https://solsea.io/",
     twitter: "https://x.com/SolSeaNFT",

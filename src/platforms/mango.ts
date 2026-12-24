@@ -6,6 +6,7 @@ export const platform: PlatformRaw = {
     "Mango Markets is a decentralized trading platform that offered perpetuals, spot trading, and lending with cross-collateralization.",
   defiLlamaId: "mango-markets",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
   links: {
     website: "https://mango.markets/",
     discord: "https://discord.com/invite/pcSkP3yJMU",

@@ -12,6 +12,7 @@ export const platform: PlatformRaw = {
   platformToken: "E5ndSkaB17Dm7CsD22dvcjfrYSDLCxFcMd6z8ddCk5wp",
   tags: ["dapp", "dex", "amm"],
   isDeprecated: true,
+  deprecatedAt: 1764950105000,
 };
 
 const ammV1Contract = {

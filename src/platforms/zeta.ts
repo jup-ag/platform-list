@@ -16,6 +16,7 @@ export const platform: PlatformRaw = {
   platformToken: "ZEXy1pqteRu3n13kdyh4LwPQknkFk3GzmMYMuNadWPo",
   tags: ["dapp", "dex", "trading"],
   isDeprecated: true,
+  deprecatedAt: 1767953194000,
 };
 
 const mainContract = {

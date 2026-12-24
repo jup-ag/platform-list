@@ -9,6 +9,7 @@ export const platform: PlatformRaw = {
   tags: ["nft-collection"],
   tokens: ["pathdXw4He1Xk3eX84pDdDZnGKEme3GivBamGCVPZ5a"],
   isDeprecated: true,
+  deprecatedAt: 1769162519000,
 };
 
 export const services: ServiceRaw[] = [];

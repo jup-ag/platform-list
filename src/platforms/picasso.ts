@@ -15,6 +15,7 @@ export const platform: PlatformRaw = {
   },
   platformToken: "966vsqwoS3ZBrHesTyAvE7esFV2kaHaDFLLXs4asPdLJ",
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
 };
 
 const contract = {

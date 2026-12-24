@@ -16,6 +16,7 @@ export const platform: PlatformRaw = {
   ],
   tags: ["tool", "dapp"],
   isDeprecated: true,
+  deprecatedAt: 1773050979000,
 };
 
 const stakingContract = {

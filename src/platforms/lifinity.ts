@@ -17,6 +17,7 @@ export const platform: PlatformRaw = {
   tokens: ["xLfNTYy76B8Tiix3hA51Jyvc1kMSFV4sPdR7szTZsRu"],
   tags: ["dapp", "dex", "amm", "defi"],
   isDeprecated: true,
+  deprecatedAt: 1767953194000,
 };
 
 const contract = {

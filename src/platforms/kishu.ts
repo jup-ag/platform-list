@@ -8,6 +8,7 @@ export const platform: PlatformRaw = {
     website: "https://staking.kishuthedog.com/",
   },
   isDeprecated: true,
+  deprecatedAt: 1767711747000,
   tags: ["memecoin"],
 };
 export const services: ServiceRaw[] = [];

@@ -14,6 +14,7 @@ export const platform: PlatformRaw = {
     documentation: "https://docs.adrastea.fi/",
   },
   isDeprecated: true,
+  deprecatedAt: 1767953194000,
   tokens: ["sctmY8fJucsJatwHz6P48RuWBBkdBMNmSMuBYrWFdrw"],
 };
 

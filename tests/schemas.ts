@@ -51,6 +51,15 @@ export const PlatformSchema = z.object({
   name: nameSchema,
   image: z.string().url(),
   tags: z.array(z.string()).min(1),
+  isDeprecated: z.boolean(),
+  // Milliseconds, no earlier than the repository's first commit: platforms
+  // deprecated before it carry its time, and a value in seconds falls below.
+  deprecatedAt: z
+    .number()
+    .int()
+    .min(1764317338000)
+    .refine((value) => value <= Date.now(), "deprecatedAt is in the future")
+    .optional(),
   links: z.object({
     website: z.string().url(),
     discord: z.string().url().optional(),

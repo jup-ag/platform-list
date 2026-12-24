@@ -14,6 +14,7 @@ export const platform: PlatformRaw = {
   platformToken: "GFX1ZjR2P15tmrSwow6FjyDYcEkoFb4p4gJCpLBjaxHD",
   tags: ["dapp"],
   isDeprecated: true,
+  deprecatedAt: 1764317338000,
 };
 
 const singleTokenPoolContract = {

@@ -13,6 +13,7 @@ export const platform: PlatformRaw = {
   tags: ["dapp", "nft-marketplace"],
   platformToken: "BWXrrYFhT7bMHmNBFoQFWdsSgA3yXoAnMhDK6Fn1eSEn",
   isDeprecated: true,
+  deprecatedAt: 1764950105000,
 };
 
 const mainContract = {
