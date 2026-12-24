@@ -400,6 +400,7 @@ import * as turbinecash from "./turbinecash";
 import * as tuyo from "./tuyo";
 import * as unclaimedsol from "./unclaimedsol";
 import * as underdog from "./underdog";
+import * as updowngo from "./updowngo";
 import * as uprock from "./uprock";
 import * as uxd from "./uxd";
 import * as vaneck from "./vaneck";
@@ -830,6 +831,7 @@ export const platforms: PlatformRaw[] = [
   tuyo.platform,
   unclaimedsol.platform,
   underdog.platform,
+  updowngo.platform,
   uprock.platform,
   uxd.platform,
   vaneck.platform,
@@ -1261,6 +1263,7 @@ export const services: ServiceRaw[] = [
   ...tuyo.services,
   ...unclaimedsol.services,
   ...underdog.services,
+  ...updowngo.services,
   ...uprock.services,
   ...uxd.services,
   ...vaneck.services,
