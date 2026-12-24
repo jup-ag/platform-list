@@ -5,6 +5,7 @@ import { PlatformRaw, ServiceRaw } from "../types";
 import * as _01 from "./01";
 import * as _1inch from "./1inch";
 import * as _21shares from "./21shares";
+import * as aave from "./aave";
 import * as accessprotocol from "./accessprotocol";
 import * as adrastea from "./adrastea";
 import * as adrena from "./adrena";
@@ -79,10 +80,14 @@ import * as coinflow from "./coinflow";
 import * as coinmarketcap from "./coinmarketcap";
 import * as coinshares from "./coinshares";
 import * as collectorcrypt from "./collectorcrypt";
+import * as compound from "./compound";
+import * as concrete from "./concrete";
+import * as convex from "./convex";
 import * as cooladdress from "./cooladdress";
 import * as cropper from "./cropper";
 import * as crossmint from "./crossmint";
 import * as cudis from "./cudis";
+import * as curve from "./curve";
 import * as cushion from "./cushion";
 import * as cyberfrogs from "./cyberfrogs";
 import * as cytonic from "./cytonic";
@@ -105,13 +110,17 @@ import * as drift from "./drift";
 import * as drip from "./drip";
 import * as dumpy from "./dumpy";
 import * as dynamic from "./dynamic";
+import * as eigencloud from "./eigencloud";
 import * as elemental from "./elemental";
 import * as ensofi from "./ensofi";
 import * as epicentral from "./epicentral";
 import * as eternalstakefinance from "./eternalstakefinance";
+import * as ethena from "./ethena";
+import * as etherfi from "./etherfi";
 import * as etherfuse from "./etherfuse";
 import * as exoticmarkets from "./exoticmarkets";
 import * as exponent from "./exponent";
+import * as falconFinance from "./falcon-finance";
 import * as famousfoxfederation from "./famousfoxfederation";
 import * as fastpoker from "./fastpoker";
 import * as fdl from "./fdl";
@@ -121,6 +130,7 @@ import * as fjordfoundry from "./fjordfoundry";
 import * as flash from "./flash";
 import * as flexlend from "./flexlend";
 import * as flowmatic from "./flowmatic";
+import * as fluid from "./fluid";
 import * as fluxbeam from "./fluxbeam";
 import * as fluxbot from "./fluxbot";
 import * as forwardindustries from "./forwardindustries";
@@ -137,6 +147,7 @@ import * as gamma from "./gamma";
 import * as garden from "./garden";
 import * as gary from "./gary";
 import * as gauntlet from "./gauntlet";
+import * as gearbox from "./gearbox";
 import * as gecko from "./gecko";
 import * as gemini from "./gemini";
 import * as genesysgo from "./genesysgo";
@@ -153,6 +164,7 @@ import * as gpool from "./gpool";
 import * as graphite from "./graphite";
 import * as grass from "./grass";
 import * as grayscale from "./grayscale";
+import * as grove from "./grove";
 import * as growcorp from "./growcorp";
 import * as guano from "./guano";
 import * as gum from "./gum";
@@ -197,10 +209,12 @@ import * as jupiterYolo from "./jupiter-yolo";
 import * as kamino from "./kamino";
 import * as kast from "./kast";
 import * as katana from "./katana";
+import * as kelp from "./kelp";
 import * as kineko from "./kineko";
 import * as kishu from "./kishu";
 import * as knightrade from "./knightrade";
 import * as kormos from "./kormos";
+import * as kpk from "./kpk";
 import * as kyros from "./kyros";
 import * as larix from "./larix";
 import * as lavarage from "./lavarage";
@@ -210,6 +224,7 @@ import * as lido from "./lido";
 import * as lifinity from "./lifinity";
 import * as ligma from "./ligma";
 import * as lince from "./lince";
+import * as liquidCollective from "./liquid-collective";
 import * as lodesupply from "./lodesupply";
 import * as lombard from "./lombard";
 import * as loopscale from "./loopscale";
@@ -225,12 +240,14 @@ import * as magiceden from "./magiceden";
 import * as magna from "./magna";
 import * as mango from "./mango";
 import * as manifest from "./manifest";
+import * as mantle from "./mantle";
 import * as maple from "./maple";
 import * as marginfi from "./marginfi";
 import * as marinade from "./marinade";
 import * as maxbid from "./maxbid";
 import * as mayan from "./mayan";
 import * as melee from "./melee";
+import * as mellow from "./mellow";
 import * as metaplex from "./metaplex";
 import * as metengine from "./metengine";
 import * as meteora from "./meteora";
@@ -240,6 +257,7 @@ import * as mooncake from "./mooncake";
 import * as moonpay from "./moonpay";
 import * as moonwalk from "./moonwalk";
 import * as moose from "./moose";
+import * as morpho from "./morpho";
 import * as myceliumfinance from "./myceliumfinance";
 import * as mysticdao from "./mysticdao";
 import * as nativeStake from "./native-stake";
@@ -276,6 +294,7 @@ import * as parrot from "./parrot";
 import * as pathfinders from "./pathfinders";
 import * as paxos from "./paxos";
 import * as paypal from "./paypal";
+import * as pendle from "./pendle";
 import * as perena from "./perena";
 import * as phantom from "./phantom";
 import * as phettagotchi from "./phettagotchi";
@@ -308,6 +327,7 @@ import * as rain from "./rain";
 import * as ratex from "./ratex";
 import * as ratio from "./ratio";
 import * as raydium from "./raydium";
+import * as re from "./re";
 import * as realms from "./realms";
 import * as reap from "./reap";
 import * as recc from "./recc";
@@ -319,6 +339,7 @@ import * as remora from "./remora";
 import * as renzo from "./renzo";
 import * as rise from "./rise";
 import * as robinhood from "./robinhood";
+import * as rocketpool from "./rocketpool";
 import * as runemine from "./runemine";
 import * as saber from "./saber";
 import * as sanctum from "./sanctum";
@@ -361,11 +382,14 @@ import * as solstice from "./solstice";
 import * as solv from "./solv";
 import * as sonarwatch from "./sonarwatch";
 import * as sonic from "./sonic";
+import * as spark from "./spark";
 import * as spdr from "./spdr";
 import * as sphere from "./sphere";
 import * as spice from "./spice";
 import * as squads from "./squads";
+import * as ssvNetwork from "./ssv-network";
 import * as stabble from "./stabble";
+import * as stakewise from "./stakewise";
 import * as stakewiz from "./stakewiz";
 import * as staratlas from "./staratlas";
 import * as stepfinance from "./stepfinance";
@@ -377,6 +401,7 @@ import * as sunrise from "./sunrise";
 import * as superstate from "./superstate";
 import * as switchboard from "./switchboard";
 import * as sygnum from "./sygnum";
+import * as symbiotic from "./symbiotic";
 import * as symmetry from "./symmetry";
 import * as tala from "./tala";
 import * as tender from "./tender";
@@ -400,11 +425,14 @@ import * as turbinecash from "./turbinecash";
 import * as tuyo from "./tuyo";
 import * as unclaimedsol from "./unclaimedsol";
 import * as underdog from "./underdog";
+import * as uniswap from "./uniswap";
 import * as uprock from "./uprock";
+import * as upshift from "./upshift";
 import * as uxd from "./uxd";
 import * as vaneck from "./vaneck";
 import * as vaultka from "./vaultka";
 import * as vectis from "./vectis";
+import * as veda from "./veda";
 import * as velocity from "./velocity";
 import * as vidar from "./vidar";
 import * as visa from "./visa";
@@ -435,6 +463,7 @@ export const platforms: PlatformRaw[] = [
   _01.platform,
   _1inch.platform,
   _21shares.platform,
+  aave.platform,
   accessprotocol.platform,
   adrastea.platform,
   adrena.platform,
@@ -509,10 +538,14 @@ export const platforms: PlatformRaw[] = [
   coinmarketcap.platform,
   coinshares.platform,
   collectorcrypt.platform,
+  compound.platform,
+  concrete.platform,
+  convex.platform,
   cooladdress.platform,
   cropper.platform,
   crossmint.platform,
   cudis.platform,
+  curve.platform,
   cushion.platform,
   cyberfrogs.platform,
   cytonic.platform,
@@ -535,13 +568,17 @@ export const platforms: PlatformRaw[] = [
   drip.platform,
   dumpy.platform,
   dynamic.platform,
+  eigencloud.platform,
   elemental.platform,
   ensofi.platform,
   epicentral.platform,
   eternalstakefinance.platform,
+  ethena.platform,
+  etherfi.platform,
   etherfuse.platform,
   exoticmarkets.platform,
   exponent.platform,
+  falconFinance.platform,
   famousfoxfederation.platform,
   fastpoker.platform,
   fdl.platform,
@@ -551,6 +588,7 @@ export const platforms: PlatformRaw[] = [
   flash.platform,
   flexlend.platform,
   flowmatic.platform,
+  fluid.platform,
   fluxbeam.platform,
   fluxbot.platform,
   forwardindustries.platform,
@@ -567,6 +605,7 @@ export const platforms: PlatformRaw[] = [
   garden.platform,
   gary.platform,
   gauntlet.platform,
+  gearbox.platform,
   gecko.platform,
   gemini.platform,
   genesysgo.platform,
@@ -583,6 +622,7 @@ export const platforms: PlatformRaw[] = [
   graphite.platform,
   grass.platform,
   grayscale.platform,
+  grove.platform,
   growcorp.platform,
   guano.platform,
   gum.platform,
@@ -627,10 +667,12 @@ export const platforms: PlatformRaw[] = [
   kamino.platform,
   kast.platform,
   katana.platform,
+  kelp.platform,
   kineko.platform,
   kishu.platform,
   knightrade.platform,
   kormos.platform,
+  kpk.platform,
   kyros.platform,
   larix.platform,
   lavarage.platform,
@@ -640,6 +682,7 @@ export const platforms: PlatformRaw[] = [
   lifinity.platform,
   ligma.platform,
   lince.platform,
+  liquidCollective.platform,
   lodesupply.platform,
   lombard.platform,
   loopscale.platform,
@@ -655,12 +698,14 @@ export const platforms: PlatformRaw[] = [
   magna.platform,
   mango.platform,
   manifest.platform,
+  mantle.platform,
   maple.platform,
   marginfi.platform,
   marinade.platform,
   maxbid.platform,
   mayan.platform,
   melee.platform,
+  mellow.platform,
   metaplex.platform,
   metengine.platform,
   meteora.platform,
@@ -670,6 +715,7 @@ export const platforms: PlatformRaw[] = [
   moonpay.platform,
   moonwalk.platform,
   moose.platform,
+  morpho.platform,
   myceliumfinance.platform,
   mysticdao.platform,
   nativeStake.platform,
@@ -706,6 +752,7 @@ export const platforms: PlatformRaw[] = [
   pathfinders.platform,
   paxos.platform,
   paypal.platform,
+  pendle.platform,
   perena.platform,
   phantom.platform,
   phettagotchi.platform,
@@ -738,6 +785,7 @@ export const platforms: PlatformRaw[] = [
   ratex.platform,
   ratio.platform,
   raydium.platform,
+  re.platform,
   realms.platform,
   reap.platform,
   recc.platform,
@@ -749,6 +797,7 @@ export const platforms: PlatformRaw[] = [
   renzo.platform,
   rise.platform,
   robinhood.platform,
+  rocketpool.platform,
   runemine.platform,
   saber.platform,
   sanctum.platform,
@@ -791,11 +840,14 @@ export const platforms: PlatformRaw[] = [
   solv.platform,
   sonarwatch.platform,
   sonic.platform,
+  spark.platform,
   spdr.platform,
   sphere.platform,
   spice.platform,
   squads.platform,
+  ssvNetwork.platform,
   stabble.platform,
+  stakewise.platform,
   stakewiz.platform,
   staratlas.platform,
   stepfinance.platform,
@@ -807,6 +859,7 @@ export const platforms: PlatformRaw[] = [
   superstate.platform,
   switchboard.platform,
   sygnum.platform,
+  symbiotic.platform,
   symmetry.platform,
   tala.platform,
   tender.platform,
@@ -830,11 +883,14 @@ export const platforms: PlatformRaw[] = [
   tuyo.platform,
   unclaimedsol.platform,
   underdog.platform,
+  uniswap.platform,
   uprock.platform,
+  upshift.platform,
   uxd.platform,
   vaneck.platform,
   vaultka.platform,
   vectis.platform,
+  veda.platform,
   velocity.platform,
   vidar.platform,
   visa.platform,
@@ -866,6 +922,7 @@ export const services: ServiceRaw[] = [
   ..._01.services,
   ..._1inch.services,
   ..._21shares.services,
+  ...aave.services,
   ...accessprotocol.services,
   ...adrastea.services,
   ...adrena.services,
@@ -940,10 +997,14 @@ export const services: ServiceRaw[] = [
   ...coinmarketcap.services,
   ...coinshares.services,
   ...collectorcrypt.services,
+  ...compound.services,
+  ...concrete.services,
+  ...convex.services,
   ...cooladdress.services,
   ...cropper.services,
   ...crossmint.services,
   ...cudis.services,
+  ...curve.services,
   ...cushion.services,
   ...cyberfrogs.services,
   ...cytonic.services,
@@ -966,13 +1027,17 @@ export const services: ServiceRaw[] = [
   ...drip.services,
   ...dumpy.services,
   ...dynamic.services,
+  ...eigencloud.services,
   ...elemental.services,
   ...ensofi.services,
   ...epicentral.services,
   ...eternalstakefinance.services,
+  ...ethena.services,
+  ...etherfi.services,
   ...etherfuse.services,
   ...exoticmarkets.services,
   ...exponent.services,
+  ...falconFinance.services,
   ...famousfoxfederation.services,
   ...fastpoker.services,
   ...fdl.services,
@@ -982,6 +1047,7 @@ export const services: ServiceRaw[] = [
   ...flash.services,
   ...flexlend.services,
   ...flowmatic.services,
+  ...fluid.services,
   ...fluxbeam.services,
   ...fluxbot.services,
   ...forwardindustries.services,
@@ -998,6 +1064,7 @@ export const services: ServiceRaw[] = [
   ...garden.services,
   ...gary.services,
   ...gauntlet.services,
+  ...gearbox.services,
   ...gecko.services,
   ...gemini.services,
   ...genesysgo.services,
@@ -1014,6 +1081,7 @@ export const services: ServiceRaw[] = [
   ...graphite.services,
   ...grass.services,
   ...grayscale.services,
+  ...grove.services,
   ...growcorp.services,
   ...guano.services,
   ...gum.services,
@@ -1058,10 +1126,12 @@ export const services: ServiceRaw[] = [
   ...kamino.services,
   ...kast.services,
   ...katana.services,
+  ...kelp.services,
   ...kineko.services,
   ...kishu.services,
   ...knightrade.services,
   ...kormos.services,
+  ...kpk.services,
   ...kyros.services,
   ...larix.services,
   ...lavarage.services,
@@ -1071,6 +1141,7 @@ export const services: ServiceRaw[] = [
   ...lifinity.services,
   ...ligma.services,
   ...lince.services,
+  ...liquidCollective.services,
   ...lodesupply.services,
   ...lombard.services,
   ...loopscale.services,
@@ -1086,12 +1157,14 @@ export const services: ServiceRaw[] = [
   ...magna.services,
   ...mango.services,
   ...manifest.services,
+  ...mantle.services,
   ...maple.services,
   ...marginfi.services,
   ...marinade.services,
   ...maxbid.services,
   ...mayan.services,
   ...melee.services,
+  ...mellow.services,
   ...metaplex.services,
   ...metengine.services,
   ...meteora.services,
@@ -1101,6 +1174,7 @@ export const services: ServiceRaw[] = [
   ...moonpay.services,
   ...moonwalk.services,
   ...moose.services,
+  ...morpho.services,
   ...myceliumfinance.services,
   ...mysticdao.services,
   ...nativeStake.services,
@@ -1137,6 +1211,7 @@ export const services: ServiceRaw[] = [
   ...pathfinders.services,
   ...paxos.services,
   ...paypal.services,
+  ...pendle.services,
   ...perena.services,
   ...phantom.services,
   ...phettagotchi.services,
@@ -1169,6 +1244,7 @@ export const services: ServiceRaw[] = [
   ...ratex.services,
   ...ratio.services,
   ...raydium.services,
+  ...re.services,
   ...realms.services,
   ...reap.services,
   ...recc.services,
@@ -1180,6 +1256,7 @@ export const services: ServiceRaw[] = [
   ...renzo.services,
   ...rise.services,
   ...robinhood.services,
+  ...rocketpool.services,
   ...runemine.services,
   ...saber.services,
   ...sanctum.services,
@@ -1222,11 +1299,14 @@ export const services: ServiceRaw[] = [
   ...solv.services,
   ...sonarwatch.services,
   ...sonic.services,
+  ...spark.services,
   ...spdr.services,
   ...sphere.services,
   ...spice.services,
   ...squads.services,
+  ...ssvNetwork.services,
   ...stabble.services,
+  ...stakewise.services,
   ...stakewiz.services,
   ...staratlas.services,
   ...stepfinance.services,
@@ -1238,6 +1318,7 @@ export const services: ServiceRaw[] = [
   ...superstate.services,
   ...switchboard.services,
   ...sygnum.services,
+  ...symbiotic.services,
   ...symmetry.services,
   ...tala.services,
   ...tender.services,
@@ -1261,11 +1342,14 @@ export const services: ServiceRaw[] = [
   ...tuyo.services,
   ...unclaimedsol.services,
   ...underdog.services,
+  ...uniswap.services,
   ...uprock.services,
+  ...upshift.services,
   ...uxd.services,
   ...vaneck.services,
   ...vaultka.services,
   ...vectis.services,
+  ...veda.services,
   ...velocity.services,
   ...vidar.services,
   ...visa.services,
