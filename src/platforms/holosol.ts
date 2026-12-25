@@ -7,7 +7,7 @@ export const platform: PlatformRaw = {
     "Holosol provides sovereign Solana and multi-chain RPC infrastructure with native HTTP 402 (x402 v2) pay-per-call settlement, on-chain Token-2022 payment specifications (HX402), and escrow-backed streaming endpoints.",
   links: {
     website: "https://holosol.xyz/",
-    twitter: "https://x.com/STACCart",
+    twitter: "https://x.com/staccoverflow",
     github: "https://github.com/staccDOTsol/holosol-iaas",
   },
   tokens: ["CbVwNM5WuBhrGbZTc1Yfxy8Ec2r85trYznuZe4uJb24D"],
