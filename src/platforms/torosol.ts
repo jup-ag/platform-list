@@ -7,7 +7,7 @@ export const platform: PlatformRaw = {
     "toroSOL is a 100% SOL-backed Token-2022 Liquid Staking Token running on the unmodified Sanctum SPL Stake Pool, combining native Solana validator staking with epoch-scheduled transfer-fee burn mechanics that raise SOL-per-token NAV.",
   links: {
     website: "https://torosol.fun/",
-    twitter: "https://x.com/STACCart",
+    twitter: "https://x.com/staccoverflow",
     github: "https://github.com/staccDOTsol/torosol",
   },
   tokens: ["Gmd2K22WVRjhMH7eFfAWNa2y782zKSgHcgd8Gd457Mzt"],
