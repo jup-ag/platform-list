@@ -11,6 +11,8 @@ export const platform: PlatformRaw = {
   },
   platformToken: "SHDWyBxihqiCj6YekG2GUr7wqKLeLAMK1gHZck9pL6y",
   tags: ["tool", "depin", "infrastructure"],
+  isDeprecated: true,
+  deprecatedAt: 1798459715000,
 };
 
 const stakingContract = {
