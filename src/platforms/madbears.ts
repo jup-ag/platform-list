@@ -5,7 +5,7 @@ export const platform: PlatformRaw = {
   description:
     "Mad Bears Club is a Web3 investment community featuring an NFT collection, MBC token, and copy trading services.",
   links: {
-    website: "https://staking.madbears.club/",
+    website: "https://x.com/madbearsclub",
     twitter: "https://x.com/madbearsclub",
   },
   tags: ["nft-collection"],

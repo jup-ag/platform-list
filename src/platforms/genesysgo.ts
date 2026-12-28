@@ -5,11 +5,9 @@ export const platform: PlatformRaw = {
   description:
     "The first & only decentralized data storage network powered exclusively by mobile devices. Scalable, secure, trustless.",
   links: {
-    website: "https://www.shdwdrive.com/",
+    website: "https://github.com/GenesysGo",
     discord: "https://discord.com/invite/shdwdrive",
-    twitter: "https://x.com/genesysgo",
     github: "https://github.com/GenesysGo",
-    documentation: "https://docs.shdwdrive.com/",
   },
   platformToken: "SHDWyBxihqiCj6YekG2GUr7wqKLeLAMK1gHZck9pL6y",
   tags: ["tool", "depin", "infrastructure"],

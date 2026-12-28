@@ -5,7 +5,7 @@ export const platform: PlatformRaw = {
   description: "Token Launch Hub",
   tags: ["dapp", "launchpad", "trading", "defi"],
   links: {
-    website: "https://pumpkin.fun/",
+    website: "https://x.com/pumpkindotfun",
     telegram: "https://t.me/pumpkindotfun",
     documentation: "https://pumpkindotfun.gitbook.io/",
     twitter: "https://x.com/pumpkindotfun",

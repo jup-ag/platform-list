@@ -5,11 +5,11 @@ export const platform: PlatformRaw = {
   description:
     "Epicentral Labs is building the essential infrastructure to make options trading a reality on the Solana Blockchain by bringing new decentralized finance derivatives to Solana through the Epicentral DAO.",
   links: {
-    website: "https://www.epicentrallabs.com/",
+    website: "https://epicentral.markets/",
     discord: "https://discord.gg/5asAuY2sR8",
-    twitter: "https://x.com/EpicentralLabs",
+    twitter: "https://x.com/epicentral_",
     github: "https://github.com/EpicentralLabs",
-    documentation: "https://docs.opx.markets/docs",
+    documentation: "https://docs.epicentral.markets/",
   },
   tags: ["dapp"],
   platformToken: "LABSh5DTebUcUbEoLzXKCiXFJLecDFiDWiBGUU1GpxR",
