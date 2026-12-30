@@ -1,6 +1,6 @@
 {
   "name": "@jup-ag/platform-list",
-  "version": "1.2.124",
+  "version": "1.2.125",
   "private": false,
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
