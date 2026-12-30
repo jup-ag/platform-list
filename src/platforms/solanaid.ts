@@ -12,7 +12,7 @@ export const platform: PlatformRaw = {
   tags: ["dapp"],
   platformToken: "SoLiDMWBct5TurG1LNcocemBK7QmTn4P33GSrRrcd2n",
   isDeprecated: true,
-  deprecatedAt: 1798459715000,
+  deprecatedAt: 1798623595000,
 };
 
 const contract = {

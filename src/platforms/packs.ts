@@ -12,7 +12,7 @@ export const platform: PlatformRaw = {
   },
   platformToken: "packDNgLRrmHPwnpbTKs87e2uRN9UgRsfkwQuSf2JwL",
   isDeprecated: true,
-  deprecatedAt: 1798459715000,
+  deprecatedAt: 1798623595000,
 };
 
 const mainContract = {

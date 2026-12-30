@@ -13,8 +13,6 @@ export const platform: PlatformRaw = {
     github: "https://github.com/stabbleorg",
   },
   platformToken: "STBuyENwJ1GP4yNZCjwavn92wYLEY3t5S1kVS5kwyS1",
-  isDeprecated: true,
-  deprecatedAt: 1798459715000,
 };
 
 const weghtedPoolContract = {

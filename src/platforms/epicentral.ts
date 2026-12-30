@@ -27,7 +27,6 @@ export const stakingService: ServiceRaw = {
   name: "Staking",
   platformId: platform.id,
   contractsRaw: [stakingContract],
-  link: "https://stake.opx.markets/",
 };
 
 export const services: ServiceRaw[] = [stakingService];
