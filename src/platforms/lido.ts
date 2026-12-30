@@ -4,16 +4,18 @@ export const platform: PlatformRaw = {
   id: "lido",
   name: "Lido",
   description:
-    "Lido was a liquid staking protocol issuing stSOL, now deprecated with users migrated to native staking.",
+    "Lido is a liquid staking protocol for Ethereum that issues stETH, a token representing staked ETH and its rewards.",
+  defiLlamaId: "lido",
   links: {
     website: "https://lido.fi/",
     twitter: "https://x.com/lidofinance",
+    discord: "https://discord.com/invite/lido",
+    telegram: "https://t.me/lidofinance",
     github: "https://github.com/lidofinance",
+    documentation: "https://docs.lido.fi/",
   },
   tags: ["dapp", "lst"],
   tokens: ["7dHbWXmci3dT8UFYWYZweBLXgycu7Y3iL6trKn1Y7ARj"],
-  isDeprecated: true,
-  deprecatedAt: 1764950105000,
 };
 
 const mainContract = {
