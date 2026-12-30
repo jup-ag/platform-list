@@ -11,6 +11,8 @@ export const platform: PlatformRaw = {
       "https://explorer.solana.com/address/98GFMMGucYHmHSk91HWr4W4mHAxU38sUM7RYf8rVRBmQ",
   },
   platformToken: "packDNgLRrmHPwnpbTKs87e2uRN9UgRsfkwQuSf2JwL",
+  isDeprecated: true,
+  deprecatedAt: 1798459715000,
 };
 
 const mainContract = {
