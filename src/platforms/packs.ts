@@ -7,11 +7,12 @@ export const platform: PlatformRaw = {
     "Packs is a Solana-based on-chain card collecting protocol centered around group pack openings, card rewards, and staking.",
   tags: ["dapp"],
   links: {
-    website: "https://packs.supply",
-    twitter: "https://x.com/packs_supply",
-    documentation: "https://packs.supply/about",
+    website:
+      "https://explorer.solana.com/address/98GFMMGucYHmHSk91HWr4W4mHAxU38sUM7RYf8rVRBmQ",
   },
   platformToken: "packDNgLRrmHPwnpbTKs87e2uRN9UgRsfkwQuSf2JwL",
+  isDeprecated: true,
+  deprecatedAt: 1798623595000,
 };
 
 const mainContract = {

@@ -6,12 +6,12 @@ export const platform: PlatformRaw = {
     "Triad is a prediction markets platform for trading politics, crypto, sports & culture.",
   tags: ["dapp", "prediction", "defi"],
   links: {
-    website: "https://app.triadfi.co/",
+    website: "https://www.triadmarkets.app/",
     discord: "http://discord.gg/triadfi",
     telegram: "https://t.me/triad369",
     twitter: "https://x.com/triadmarkets",
     github: "https://github.com/triadxyz",
-    documentation: "https://docs.triadfi.co/",
+    documentation: "https://docs.triadmarkets.app/",
   },
   platformToken: "t3DohmswhKk94PPbPYwA6ZKACyY3y5kbcqeQerAJjmV",
 };

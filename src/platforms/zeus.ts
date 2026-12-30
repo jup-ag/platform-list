@@ -3,7 +3,7 @@ export const platform: PlatformRaw = {
   id: "zeus",
   name: "Zeus",
   links: {
-    website: "https://app.zeusguardian.io/",
+    website: "https://app.zeusnetwork.xyz/",
     twitter: "https://x.com/ZeusNetworkHQ",
     documentation: "https://docs.zeusnetwork.xyz/",
     github: "https://github.com/ZeusNetworkHQ",
@@ -85,7 +85,7 @@ export const stakingService: ServiceRaw = {
   name: "Staking",
   platformId: platform.id,
   contractsRaw: [delegatorContract],
-  link: "https://app.zeusguardian.io/",
+  link: "https://app.zeusnetwork.xyz/delegate",
   description:
     "Guardian staking program allowing users to delegate tokens to secure the cross-chain messaging network and earn rewards.",
 };

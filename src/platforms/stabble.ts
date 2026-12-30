@@ -6,12 +6,11 @@ export const platform: PlatformRaw = {
   defiLlamaId: "stabble",
   tags: ["dapp", "amm", "defi"],
   links: {
-    website: "https://app.stabble.org/",
+    website: "https://x.com/stabbleorg",
     discord: "https://discord.com/invite/SfkybtttdC",
     telegram: "https://t.me/+XWwNwDja8Oo4M2Y8",
     twitter: "https://x.com/stabbleorg",
     github: "https://github.com/stabbleorg",
-    documentation: "https://docs.stabble.org/",
   },
   platformToken: "STBuyENwJ1GP4yNZCjwavn92wYLEY3t5S1kVS5kwyS1",
 };
@@ -39,7 +38,6 @@ export const stablePoolsService: ServiceRaw = {
   name: "Stable Pools",
   platformId: platform.id,
   contractsRaw: [stablePoolContract],
-  link: "https://app.stabble.org/pools",
   description:
     "Optimized AMM pools for stablecoins and pegged assets with low slippage and minimal impermanent loss through stable swap curves.",
 };
@@ -49,7 +47,6 @@ export const weightedPoolsService: ServiceRaw = {
   name: "Weighted Pools",
   platformId: platform.id,
   contractsRaw: [weghtedPoolContract],
-  link: "https://app.stabble.org/pools",
   description:
     "Balancer-style weighted pools supporting custom asset ratios for diversified liquidity provision beyond standard 50/50 splits.",
 };

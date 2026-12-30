@@ -5,7 +5,7 @@ export const platform: PlatformRaw = {
   description:
     "Gary is a memecoin with token locking features for community engagement.",
   links: {
-    website: "https://gary.club/lock_gary",
+    website: "https://gary.club/",
     twitter: "https://x.com/GaryCoinOnSol",
   },
   tags: ["memecoin"],

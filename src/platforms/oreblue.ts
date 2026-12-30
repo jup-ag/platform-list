@@ -6,13 +6,14 @@ export const platform: PlatformRaw = {
     "ZORB is a proof-of-work mining platform, a variant of the ORE mining ecosystem.",
   tags: ["tool"],
   links: {
-    website: "https://zorb.supply/",
+    website: "https://x.com/ZORBsupply",
     discord: "https://discord.com/invite/69uxav4fe4",
     twitter: "https://x.com/ZORBsupply",
-    documentation: "https://zorb.supply/about",
   },
   platformToken: "orebyr4mDiPDVgnfqvF5xiu5gKnh94Szuz8dqgNqdJn",
   addedAt: 1764072000000,
+  isDeprecated: true,
+  deprecatedAt: 1798623595000,
 };
 
 const v3Contract = {
