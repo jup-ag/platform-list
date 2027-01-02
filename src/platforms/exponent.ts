@@ -54,4 +54,22 @@ export const vaultsService: ServiceRaw = {
   contractsRaw: [vaultsContract],
 };
 
-export const services: ServiceRaw[] = [service, v2Service, vaultsService];
+const orderbookContract = {
+  name: "Orderbook",
+  address: "XPBookgQTN2p8Yw1C2La35XkPMmZTCEYH77AdReVvK1",
+  networkId: NetworkId.solana,
+};
+
+export const orderbookService: ServiceRaw = {
+  id: `${platform.id}-orderbook`,
+  name: "Orderbook",
+  platformId: platform.id,
+  contractsRaw: [orderbookContract],
+};
+
+export const services: ServiceRaw[] = [
+  service,
+  v2Service,
+  vaultsService,
+  orderbookService,
+];

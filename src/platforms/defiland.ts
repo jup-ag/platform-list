@@ -28,4 +28,17 @@ export const stakingService: ServiceRaw = {
   contractsRaw: [contract],
 };
 
-export const services: ServiceRaw[] = [stakingService];
+const lpStakingContract = {
+  name: "LP Staking",
+  address: "3s4zaydvjBQE7nE4nKDuDjmyjZ8DkenU7ctbq2oJj6Wc",
+  networkId: NetworkId.solana,
+};
+
+export const lpStakingService: ServiceRaw = {
+  id: `${platform.id}-lp-staking`,
+  name: "LP Staking",
+  platformId: platform.id,
+  contractsRaw: [lpStakingContract],
+};
+
+export const services: ServiceRaw[] = [stakingService, lpStakingService];

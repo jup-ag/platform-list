@@ -22,7 +22,7 @@ const tradeContract = {
 };
 
 const stakeContract = {
-  name: "Stake",
+  name: "LP Staking",
   address: "LPMWczEVgXyQ3979XaqqEttanCXmYGvtJqPVtw1PvC8",
   networkId: NetworkId.solana,
 };
@@ -35,9 +35,9 @@ export const tradeService: ServiceRaw = {
 };
 export const stakeService: ServiceRaw = {
   id: `${platform.id}-stake`,
-  name: "Trade",
+  name: "LP Staking",
   platformId: platform.id,
   contractsRaw: [stakeContract],
 };
 
-export const services: ServiceRaw[] = [tradeService];
+export const services: ServiceRaw[] = [tradeService, stakeService];

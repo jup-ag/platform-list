@@ -214,6 +214,21 @@ export const launchpadService: ServiceRaw = {
     "Token launch platform enabling new projects to bootstrap liquidity and distribute tokens through fair launch mechanics.",
 };
 
+const burnAndEarnContract = {
+  name: "LP Lock",
+  address: "LockrWmn6K5twhz3y9w1dQERbmgSaRkfnTeTKbpofwE",
+  networkId: NetworkId.solana,
+};
+
+export const burnAndEarnService: ServiceRaw = {
+  id: `${platform.id}-burn-and-earn`,
+  name: "Burn & Earn",
+  platformId: platform.id,
+  contractsRaw: [burnAndEarnContract],
+  description:
+    "Locks CLMM positions and CPMM liquidity permanently while the Fee Key NFT holder keeps claiming trading fees.",
+};
+
 export const services: ServiceRaw[] = [
   ammV4Service,
   ammV5Service,
@@ -229,4 +244,5 @@ export const services: ServiceRaw[] = [
   idoV3Service,
   idoV4Service,
   launchpadService,
+  burnAndEarnService,
 ];

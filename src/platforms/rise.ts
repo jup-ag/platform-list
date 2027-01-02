@@ -26,4 +26,17 @@ export const service: ServiceRaw = {
   contractsRaw: [contract],
 };
 
-export const services: ServiceRaw[] = [service];
+const proContract = {
+  name: "Rise Pro",
+  address: "RiseP9yY3UnMxd1df7mgGJiR39frg9QGsr1ro3zxrDq",
+  networkId: NetworkId.solana,
+};
+
+export const proService: ServiceRaw = {
+  id: `${platform.id}-pro`,
+  name: "Rise Pro",
+  platformId: platform.id,
+  contractsRaw: [proContract],
+};
+
+export const services: ServiceRaw[] = [service, proService];
