@@ -13,6 +13,8 @@ export const platform: PlatformRaw = {
   defiLlamaId: "defituna",
   tags: ["dapp", "dex", "amm", "defi", "lending"],
   platformToken: "TUNAfXDZEdQizTMTh3uEvNvYqJmqFHZbEJt8joP4cyx",
+  isDeprecated: true,
+  deprecatedAt: 1798897962000,
 };
 
 const defiTunaContract = {
